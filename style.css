@@ -1,0 +1,25 @@
+h1{
+    font-size: 40px;
+}
+h3{
+    font-weight: 100;
+}
+body{
+    background-color: #c1c1c1;
+    text-align: center;
+}
+img{
+    height: 100px;
+    width: 100px;
+}
+h4{
+    font-size: 3px;
+}
+a:visited{
+    color: brown;
+    text-decoration-color: goldenrod;
+}
+a:hover{
+    color: blue;
+
+}
